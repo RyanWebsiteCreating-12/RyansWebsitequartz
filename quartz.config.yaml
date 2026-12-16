@@ -7,7 +7,7 @@ configuration:
   analytics:
     provider: plausible
   locale: en-US
-  baseUrl: ryanswebsite.github.io/quartz
+  baseUrl: ryanwebsitecreating-12.github.io/RyansWebsitequartz/
   ignorePatterns:
     - private
     - templates
