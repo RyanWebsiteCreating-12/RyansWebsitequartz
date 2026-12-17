@@ -23,4 +23,6 @@ The goal of flashing MinUI was similar to using slot. A simple interface that li
 
 MinUI came with [PortMaster](https://portmaster.games), which opened the door for indie PC games on the Brick. Most of my time has been spent with [Balatro (PortMaster)](https://portmaster.games/port/?name=balatro), and I'm now doing a second playthrough of [Undertale (PortMaster)](https://portmaster.games/port/?name=undertale). While PortMaster can be temperamental (Shovel Knight's port relies on 32-bit Linux/box86 execution), experimenting with and playing through games that I experienced as a child has been a joy.
 
+[[index|Home]]
+
 

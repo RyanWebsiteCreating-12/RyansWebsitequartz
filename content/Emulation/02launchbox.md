@@ -14,3 +14,5 @@ There is also an incredible satisfaction I derive from precise, alphabetical org
 ![launchbox2](launchbox2.png)
 
 LaunchBox also directly integrates with emulators like [PCSX2](https://pcsx2.net) and [Dolphin](https://dolphin-emu.org), enabling automatic updates and double-click launch functionality. This creates a sense of immersion, as you never have to leave LaunchBox, regardless of the platform you are playing.
+
+[[index|Home]]

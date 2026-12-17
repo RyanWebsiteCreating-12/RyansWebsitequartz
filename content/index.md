@@ -6,6 +6,8 @@ This is a personal project reflecting my interests and curating a digital garden
 # Navigation
 
 ## Digital Garden
+
+### [Music Corner](02musiccorner.md)
 ### [Tech Corner](01techdigitalgarden.md)
 
 ## Emulation
