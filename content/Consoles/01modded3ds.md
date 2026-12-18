@@ -10,3 +10,5 @@ While AI vibe coding is a contentious topic, porting games forward or backward o
 Hoenn was my first Pokémon experience, playing through Alpha Sapphire and Omega Ruby on the 3DS, and then moving back to Sapphire on the GBA SP. This Emerald port has become my favourite way to experience the third generation (sans new innovations like Mega Evolution and Pokémon up to Gen VI).
 
 ![02emerald3ds](02emerald3ds.png)
+
+[[index|Home]]

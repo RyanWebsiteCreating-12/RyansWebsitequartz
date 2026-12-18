@@ -5,6 +5,9 @@ This is a personal project reflecting my interests and curating a digital garden
 
 # Navigation
 
+## Consoles
+
+### [Modded 3DS](01modded3ds.md)
 ## Digital Garden
 
 ### [Music Corner](02musiccorner.md)
